@@ -1,0 +1,292 @@
+[
+  {
+    "style_id": "ballet",
+    "style_name": "Ballet",
+    "origin": "France / Italie",
+    "description": "Danse classique codifiée et technique, fondée sur la grâce, la précision et la rigueur corporelle.",
+    "moves": [
+      {
+        "id": "ballet_plie",
+        "name": "Plié",
+        "level": "Débutant",
+        "difficulty_score": 1,
+        "muscle_focus": ["jambes", "équilibre"],
+        "tags": ["barre", "fondamental", "échauffement"],
+        "description": "Flexion contrôlée des genoux en maintenant le dos droit et les pieds en position. Mouvement de base essentiel pour tout danseur classique.",
+        "video_url": "https://www.youtube.com/watch?v=lT7wjVBMz_4"
+      },
+      {
+        "id": "ballet_tendu",
+        "name": "Tendu",
+        "level": "Débutant",
+        "difficulty_score": 2,
+        "muscle_focus": ["jambes", "pieds", "posture"],
+        "tags": ["barre", "fondamental"],
+        "description": "Extension de la jambe en glissant le pied au sol jusqu'à la pointe, puis retour. Travaille la précision et le contrôle du pied.",
+        "video_url": "https://www.youtube.com/watch?v=aTGJqLpuZFs"
+      },
+      {
+        "id": "ballet_releve",
+        "name": "Relevé",
+        "level": "Débutant",
+        "difficulty_score": 2,
+        "muscle_focus": ["mollets", "équilibre", "pieds"],
+        "tags": ["barre", "fondamental", "équilibre"],
+        "description": "Élévation sur les demi-pointes ou les pointes en maintenant l'alignement du corps. Renforce les chevilles et le sens de l'équilibre.",
+        "video_url": "https://www.youtube.com/watch?v=5aF2cDHdQOE"
+      },
+      {
+        "id": "ballet_arabesque",
+        "name": "Arabesque",
+        "level": "Intermédiaire",
+        "difficulty_score": 3,
+        "muscle_focus": ["dos", "jambes", "équilibre", "gainage"],
+        "tags": ["centre", "ligne", "grâce"],
+        "description": "Position sur une jambe avec l'autre jambe étendue derrière soi, bras allongés. Requiert souplesse, force et équilibre.",
+        "video_url": "https://www.youtube.com/watch?v=t4ZPBAvhh_0"
+      },
+      {
+        "id": "ballet_pirouette",
+        "name": "Pirouette",
+        "level": "Avancé",
+        "difficulty_score": 4,
+        "muscle_focus": ["gainage", "équilibre", "jambes"],
+        "tags": ["centre", "tours", "technique"],
+        "description": "Tour complet sur une jambe en position relevée. Nécessite un excellent placement, un bon spotting et une coordination précise.",
+        "video_url": "https://www.youtube.com/watch?v=0Bx6YkOaQPg"
+      }
+    ]
+  },
+  {
+    "style_id": "hip_hop",
+    "style_name": "Hip-Hop",
+    "origin": "États-Unis (Bronx, New York)",
+    "description": "Danse urbaine née dans les années 70, caractérisée par son énergie, sa créativité et son lien avec la musique hip-hop.",
+    "moves": [
+      {
+        "id": "hiphop_bounce",
+        "name": "Bounce",
+        "level": "Débutant",
+        "difficulty_score": 1,
+        "muscle_focus": ["jambes", "cardio"],
+        "tags": ["groove", "fondamental", "échauffement"],
+        "description": "Mouvement de rebond rythmique avec les genoux. Base de toute danse hip-hop, il permet de trouver le groove et de se connecter à la musique.",
+        "video_url": "https://www.youtube.com/watch?v=NJezyFHCmNQ"
+      },
+      {
+        "id": "hiphop_toprock",
+        "name": "Top Rock",
+        "level": "Débutant",
+        "difficulty_score": 2,
+        "muscle_focus": ["jambes", "coordination", "cardio"],
+        "tags": ["debout", "breakdance", "fondamental"],
+        "description": "Séquence de pas debout exécutée avant de descendre au sol en breakdance. Mêle pas croisés, kicks et mouvements de bras.",
+        "video_url": "https://www.youtube.com/watch?v=4MFcaRlQSYs"
+      },
+      {
+        "id": "hiphop_wave",
+        "name": "Wave (Vague)",
+        "level": "Intermédiaire",
+        "difficulty_score": 3,
+        "muscle_focus": ["bras", "isolation", "contrôle"],
+        "tags": ["popping", "isolation", "flow"],
+        "description": "Ondulation fluide qui traverse le corps de segment en segment, créant l'illusion d'une vague. Requiert une excellente isolation corporelle.",
+        "video_url": "https://www.youtube.com/watch?v=bS6OlSYeaJA"
+      },
+      {
+        "id": "hiphop_windmill",
+        "name": "Windmill (Coupole)",
+        "level": "Avancé",
+        "difficulty_score": 5,
+        "muscle_focus": ["dos", "gainage", "épaules", "cardio"],
+        "tags": ["breakdance", "powermove", "sol"],
+        "description": "Rotation continue au sol sur le dos et les épaules, jambes écartées. Mouvement emblématique du breakdance demandant force et technique.",
+        "video_url": "https://www.youtube.com/watch?v=c2mZbVHclBE"
+      },
+      {
+        "id": "hiphop_freeze",
+        "name": "Baby Freeze",
+        "level": "Intermédiaire",
+        "difficulty_score": 3,
+        "muscle_focus": ["bras", "gainage", "équilibre"],
+        "tags": ["breakdance", "freeze", "sol"],
+        "description": "Position figée en appui sur les mains et la tête, corps en équilibre. Freeze de base du breakdance, demande force et placement.",
+        "video_url": "https://www.youtube.com/watch?v=JmI6ytaXBnk"
+      }
+    ]
+  },
+  {
+    "style_id": "salsa",
+    "style_name": "Salsa",
+    "origin": "Cuba / Porto Rico",
+    "description": "Danse latine en couple ou en solo, rythmée et festive, basée sur des jeux de jambes rapides et des mouvements de hanches.",
+    "moves": [
+      {
+        "id": "salsa_basic",
+        "name": "Paso Básico",
+        "level": "Débutant",
+        "difficulty_score": 1,
+        "muscle_focus": ["jambes", "hanches"],
+        "tags": ["fondamental", "solo", "couple", "échauffement"],
+        "description": "Pas de base avant-arrière sur 8 temps. Fondation de toute la danse salsa, il ancre le rythme et le transfert de poids.",
+        "video_url": "https://www.youtube.com/watch?v=tVeSaLfRMPQ"
+      },
+      {
+        "id": "salsa_cross_body_lead",
+        "name": "Cross Body Lead",
+        "level": "Débutant",
+        "difficulty_score": 2,
+        "muscle_focus": ["jambes", "coordination"],
+        "tags": ["couple", "fondamental", "guidage"],
+        "description": "Le leader guide la partenaire d'un côté à l'autre en la faisant traverser devant lui. Figure essentielle de la salsa en couple.",
+        "video_url": "https://www.youtube.com/watch?v=SRwEP-LGWBQ"
+      },
+      {
+        "id": "salsa_suzie_q",
+        "name": "Suzy Q",
+        "level": "Intermédiaire",
+        "difficulty_score": 3,
+        "muscle_focus": ["hanches", "jambes", "style"],
+        "tags": ["solo", "footwork", "style"],
+        "description": "Mouvement de pieds stylisé avec rotation des hanches, exécuté sur place. Ajoute du style et du caractère à la danse.",
+        "video_url": "https://www.youtube.com/watch?v=sHTYEMPocuM"
+      },
+      {
+        "id": "salsa_enchufla",
+        "name": "Enchufla",
+        "level": "Intermédiaire",
+        "difficulty_score": 3,
+        "muscle_focus": ["coordination", "jambes"],
+        "tags": ["couple", "tour", "guidage"],
+        "description": "Figure en couple où les partenaires échangent leurs positions en passant l'un devant l'autre. Base de nombreuses combinaisons.",
+        "video_url": "https://www.youtube.com/watch?v=GZZQ_5vDvLU"
+      },
+      {
+        "id": "salsa_spin_combo",
+        "name": "Spin Combo",
+        "level": "Avancé",
+        "difficulty_score": 4,
+        "muscle_focus": ["équilibre", "gainage", "jambes"],
+        "tags": ["solo", "tours", "technique", "performance"],
+        "description": "Enchaînement de tours multiples avec variations de bras et changements de direction. Requiert un excellent équilibre et du spotting.",
+        "video_url": "https://www.youtube.com/watch?v=Bm3-pkJyrWI"
+      }
+    ]
+  },
+  {
+    "style_id": "contemporain",
+    "style_name": "Danse Contemporaine",
+    "origin": "Europe / États-Unis",
+    "description": "Forme d'expression libre et créative, mêlant technique classique, improvisation et exploration du mouvement.",
+    "moves": [
+      {
+        "id": "contemp_contraction",
+        "name": "Contraction",
+        "level": "Débutant",
+        "difficulty_score": 2,
+        "muscle_focus": ["abdominaux", "dos", "respiration"],
+        "tags": ["fondamental", "graham", "sol"],
+        "description": "Creusement du centre du corps initié par l'expiration, technique fondamentale de Martha Graham. Engage profondément les abdominaux.",
+        "video_url": "https://www.youtube.com/watch?v=QHfaGiaiepE"
+      },
+      {
+        "id": "contemp_release",
+        "name": "Release",
+        "level": "Débutant",
+        "difficulty_score": 1,
+        "muscle_focus": ["corps entier", "respiration"],
+        "tags": ["fondamental", "flow", "échauffement"],
+        "description": "Relâchement du corps guidé par la gravité et la respiration. Permet la fluidité et l'abandon dans le mouvement.",
+        "video_url": "https://www.youtube.com/watch?v=jL72GASQ-rI"
+      },
+      {
+        "id": "contemp_fall_recovery",
+        "name": "Fall & Recovery",
+        "level": "Intermédiaire",
+        "difficulty_score": 3,
+        "muscle_focus": ["gainage", "jambes", "coordination"],
+        "tags": ["humphrey", "dynamique", "contrôle"],
+        "description": "Jeu entre la chute contrôlée et la récupération, explorant la relation au poids et à la gravité. Technique de Doris Humphrey.",
+        "video_url": "https://www.youtube.com/watch?v=MJ8JJxaSM3k"
+      },
+      {
+        "id": "contemp_floorwork",
+        "name": "Travail au Sol",
+        "level": "Intermédiaire",
+        "difficulty_score": 3,
+        "muscle_focus": ["gainage", "bras", "souplesse"],
+        "tags": ["sol", "transition", "flow"],
+        "description": "Séquence de mouvements au sol incluant roulades, glissades et spirales. Développe la fluidité entre les niveaux d'espace.",
+        "video_url": "https://www.youtube.com/watch?v=YFPaSGXbfQA"
+      },
+      {
+        "id": "contemp_improv_score",
+        "name": "Improvisation Structurée",
+        "level": "Avancé",
+        "difficulty_score": 4,
+        "muscle_focus": ["corps entier", "créativité"],
+        "tags": ["improvisation", "créativité", "performance"],
+        "description": "Exploration libre du mouvement à partir de consignes (score). Développe l'écoute corporelle, la musicalité et la créativité.",
+        "video_url": "https://www.youtube.com/watch?v=e-QdOsvEkmU"
+      }
+    ]
+  },
+  {
+    "style_id": "dancehall",
+    "style_name": "Dancehall",
+    "origin": "Jamaïque",
+    "description": "Danse énergique et expressive née en Jamaïque, caractérisée par des mouvements percutants et une forte connexion à la musique.",
+    "moves": [
+      {
+        "id": "dh_bogle",
+        "name": "Bogle",
+        "level": "Débutant",
+        "difficulty_score": 1,
+        "muscle_focus": ["bras", "épaules", "style"],
+        "tags": ["classique", "fondamental", "échauffement"],
+        "description": "Mouvement iconique créé par Gerald Levy (Mr. Bogle). Série de gestes de bras et de mains stylisés, accessibles et groovy.",
+        "video_url": "https://www.youtube.com/watch?v=sTuLR3gM0IQ"
+      },
+      {
+        "id": "dh_wine",
+        "name": "Wine",
+        "level": "Débutant",
+        "difficulty_score": 2,
+        "muscle_focus": ["hanches", "gainage", "mobilité"],
+        "tags": ["fondamental", "hanches", "groove"],
+        "description": "Rotation circulaire fluide des hanches. Mouvement fondamental du dancehall qui développe la mobilité du bassin.",
+        "video_url": "https://www.youtube.com/watch?v=9HEOyx-YNBA"
+      },
+      {
+        "id": "dh_tek",
+        "name": "Tek",
+        "level": "Intermédiaire",
+        "difficulty_score": 3,
+        "muscle_focus": ["jambes", "cardio", "coordination"],
+        "tags": ["energie", "cardio", "percutant"],
+        "description": "Mouvement énergique avec des kicks et des sauts. Combine agilité, puissance et musicalité dans un enchaînement dynamique.",
+        "video_url": "https://www.youtube.com/watch?v=8ZkFpnSUvFo"
+      },
+      {
+        "id": "dh_gully_creepa",
+        "name": "Gully Creepa",
+        "level": "Intermédiaire",
+        "difficulty_score": 3,
+        "muscle_focus": ["dos", "épaules", "style"],
+        "tags": ["style", "ondulation", "expression"],
+        "description": "Mouvement d'ondulation du haut du corps avec une attitude distinctive. Expressif et théâtral, il demande du contrôle corporel.",
+        "video_url": "https://www.youtube.com/watch?v=A_rdCaX0YQ8"
+      },
+      {
+        "id": "dh_signal_di_plane",
+        "name": "Signal di Plane",
+        "level": "Avancé",
+        "difficulty_score": 4,
+        "muscle_focus": ["corps entier", "cardio", "coordination"],
+        "tags": ["performance", "energie", "chorégraphie"],
+        "description": "Enchaînement complexe mimant les signaux d'un contrôleur aérien. Requiert énergie, précision et une excellente musicalité.",
+        "video_url": "https://www.youtube.com/watch?v=lT0FqMuOJLk"
+      }
+    ]
+  }
+]
